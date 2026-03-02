@@ -1,0 +1,5 @@
+{
+  "name": "Classroom CS2 Generator",
+  "description": "Generate and edit images of classroom gaming sessions using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
